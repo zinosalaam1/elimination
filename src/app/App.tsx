@@ -445,7 +445,7 @@ export default function App() {
 
       {/* Footer */}
       <footer className="fixed bottom-4 text-xs text-slate-800 font-mono pointer-events-none">
-        FIGMA MAKE // ELIMINATION WAR
+       TOUR ARCADE// ELIMINATION WAR
       </footer>
     </div>
   );
